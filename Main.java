@@ -82,21 +82,21 @@ public class Main {
                         break;
 
                     case 7:
-                        System.out.print("Enter angle in degrees: ");
+                        System.out.print("Enter angle : ");
                         a = sc.nextDouble();
                         result = calc.sin(a);
                         System.out.println("Result = " + result);
                         break;
 
                     case 8:
-                        System.out.print("Enter angle in degrees: ");
+                        System.out.print("Enter angle : ");
                         a = sc.nextDouble();
                         result = calc.cos(a);
                         System.out.println("Result = " + result);
                         break;
 
                     case 9:
-                        System.out.print("Enter angle in degrees: ");
+                        System.out.print("Enter angle : ");
                         a = sc.nextDouble();
                         result = calc.tan(a);
                         System.out.println("Result = " + result);

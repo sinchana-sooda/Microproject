@@ -63,6 +63,7 @@ public double tan(double angle) {
     }
 
     return Math.tan(angle);
+    
 }
 
 @Override
